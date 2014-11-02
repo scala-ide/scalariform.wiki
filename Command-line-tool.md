@@ -4,6 +4,10 @@ Scalariform can be used as a stand-alone command-line utility.
 
 You can download the executable JAR from here: [scalariform.jar 0.1.4](https://s3.amazonaws.com/scalariform/scalariform.jar)
 
+You can also build the executable jar yourself by running `sbt one-jar` and then retrieving the jar from `cli\target\scala-2.10\scalariform.jar`
+
+To cross build the jar for all versions of scala in crossScalaVersions of `project/Build.scala` instead run the command `sbt +one-jar`
+
 ### Unix
 
 Place scalariform.jar in a directory in your `$PATH`. For example,` ~/bin/`. Create a script called `scalariform` containing:
