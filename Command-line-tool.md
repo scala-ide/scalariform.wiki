@@ -16,7 +16,7 @@ Place scalariform.jar in a directory in your `$PATH`. For example,` ~/bin/`. Cre
 
 Then make it executable:
 
-    chmod u+x ~/bin/scalariform.jar
+    chmod u+x ~/bin/scalariform
 
 ## Examples
 
