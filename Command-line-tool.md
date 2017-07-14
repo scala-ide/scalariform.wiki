@@ -2,11 +2,11 @@ Scalariform can be used as a stand-alone command-line utility.
 
 ## Installation
 
-You can download the executable JAR from here: [scalariform.jar 0.1.4](https://s3.amazonaws.com/scalariform/scalariform.jar)
+You can download the executable JAR from the [releases page](https://github.com/scala-ide/scalariform/releases)
 
-You can also build the executable jar yourself by running `sbt one-jar` and then retrieving the jar from `cli\target\scala-2.10\scalariform.jar`
+You can also build the executable jar yourself by running `sbt "project cli" "assembly"` and then retrieving the jar from `cli/target/scala-{scalaMajorVersion}/cli-assembly-{version}.jar` (rename to scalariform.jar)
 
-To cross build the jar for all versions of scala in crossScalaVersions of `project/Build.scala` instead run the command `sbt +one-jar`
+To cross build the jar for all versions of scala in crossScalaVersions of `build.sbt` instead run the command `sbt "project cli" "+assembly"
 
 ### Unix
 
@@ -59,23 +59,31 @@ Boolean preferences can be set to true with +preference, or to false with -prefe
       --version                            Show Scalariform version
     
     Preferences:
+      [+|-]alignArguments                                        Enable/disable Align arguments on different lines in the same column
       [+|-]alignParameters                                       Enable/disable Align parameters on different lines in the same column
       [+|-]alignSingleLineCaseStatements                         Enable/disable Align the arrows of consecutive single-line case statements
       [+|-]compactControlReadability                             Enable/disable Enable Compact Control Readability style
       [+|-]compactStringConcatenation                            Enable/disable Omit spaces when formatting a '+' operator on String literals
-      [+|-]doubleIndentClassDeclaration                          Enable/disable Double indent either a class's parameters or its inheritance list
+      [+|-]danglingCloseParenthesis                              Enable/disable placing a newline before a ')' in an argument expression
+      [+|-]doubleIndentClassDeclaration                          (DEPRECATED) Enable/disable Double indent a class's inheritance list
+      [+|-]doubleIndentConstructorArguments                      Enable/disable Double indent a class's parameter list
+      [+|-]doubleIndentMethodDeclaration                         Enable/disable Double indent a method's parameters, if they span multiple lines
+      [+|-]firstArgumentOnNewline                                Enable/disable Placement of the first argument to functions calls on a new line
+      [+|-]firstParameterOnNewline                               Enable/disable Placement of the first parameter in function or class definitions on a new line
       [+|-]formatXml                                             Enable/disable Format XML literals
       [+|-]indentLocalDefs                                       Enable/disable Indent local defs an extra level
       [+|-]indentPackageBlocks                                   Enable/disable Indent package blocks
       [+|-]indentWithTabs                                        Enable/disable Use a tab character for indentation
-      [+|-]multilineScaladocCommentsStartOnFirstLine             Enable/disable Start multiline Scaladoc comment body on same line as the opening '/**' 
+      [+|-]multilineScaladocCommentsStartOnFirstLine             Enable/disable Start multiline Scaladoc comment body on same line as the opening '/**'
+      [+|-]newlineAtEndOfFile                                    Enable/disable Add a newline at the end of all files
       [+|-]placeScaladocAsterisksBeneathSecondAsterisk           Enable/disable Place Scaladoc asterisks beneath the second asterisk in the opening '/**', as opposed to the first
-      [+|-]preserveDanglingCloseParenthesis                      Enable/disable Allow a newline before a ')' in an argument expression
       [+|-]preserveSpaceBeforeArguments                          Enable/disable Preserve a space before a parenthesis argument
       [+|-]rewriteArrowSymbols                                   Enable/disable Replace arrow tokens with unicode equivalents: => with ⇒, and <- with ←
       [+|-]spaceBeforeColon                                      Enable/disable Add a space before colons
+      [+|-]spaceBeforeContextColon                               Enable/disable Add a space before colons in context bounds
       [+|-]spaceInsideBrackets                                   Enable/disable Require a space after '[' and before ']'
       [+|-]spaceInsideParentheses                                Enable/disable Require a space after '(' and before ')'
+      [+|-]spacesAroundMultiImports                              Enable/disable Place spaces around multi imports (e.g. import a.{ b, c, d })
       [+|-]spacesWithinPatternBinders                            Enable/disable Add a space around the @ token in pattern binders
       -alignSingleLineCaseStatements.maxArrowIndent=[1-100]      Set Maximum number of spaces inserted before an arrow to align case statements
       -indentSpaces=[1-10]                                       Set Number of spaces to use for indentation
