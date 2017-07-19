@@ -3,4 +3,5 @@ Scalariform is a code formatter for Scala, and more generally, a library for wor
 * [[Command-line tool]]
 * [[Library]]
 * [[Maven plugin]]
+* [[Release-process]]
 * [[Swing tool]]
