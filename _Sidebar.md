@@ -1,4 +1,4 @@
-* [[Home]] - Overview of Scalariform
+* [[Home]]
 * [[Command-line tool]]
 * [[Library]]
 * [[Release-process]]
