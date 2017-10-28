@@ -4,7 +4,7 @@ Scalariform provides an API to format Scala source, as well as access tokens and
 
 You can declare a cross-version dependency on Scalariform in sbt:
 
-    libraryDependencies += "org.scalariform" %% "scalariform" % "0.2.4"
+    libraryDependencies += "org.scalariform" %% "scalariform" % "0.2.5"
 
 Or in Maven, but specifying a Scala version:
 
