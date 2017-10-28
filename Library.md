@@ -11,5 +11,5 @@ Or in Maven, but specifying a Scala version:
     <dependency>
         <groupId>org.scalariform</groupId>
         <artifactId>scalariform_2.12.4</artifactId>
-        <version>0.2.4</version>
+        <version>0.2.5</version>
     </dependency>
