@@ -59,7 +59,8 @@ Also create a GPG key and upload it:
     sbt
     > +test    
     > project scalariform
-    > +publish-signed
+    > +publishSigned
+    > (enter your GPG passphrase)
 
 Close and then release at: https://oss.sonatype.org/index.html#stagingRepositories (username = mattrussell)
 
@@ -75,11 +76,10 @@ https://github.com/n8han/herald
 
 ## Build and upload CLI tool
 
-    one-jar
+    project cli
+    assembly
 
-Then upload to:
-
-  https://github.com/mdr/scalariform/downloads
+Then attach generated jar to the new github release
 
 ## Push new branch to Github
 
